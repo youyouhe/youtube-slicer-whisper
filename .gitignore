@@ -22,11 +22,11 @@ Thumbs.db
 *.log
 logs/
 
-# Audio files (keep this commented if you want to commit test files)
-# *.wav
-# *.mp3
-# *.mp4
-# *.m4a
+# Audio files
+*.wav
+*.mp3
+*.mp4
+*.m4a
 
 # Temporary files
 *.tmp
