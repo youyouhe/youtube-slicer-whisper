@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Audio files (keep this commented if you want to commit test files)
+# *.wav
+# *.mp3
+# *.mp4
+# *.m4a
+
+# Temporary files
+*.tmp
+*.temp
+
+# Docker
+*.dockerignore
+
+# Model files (if any)
+*.pt
+*.pth
+*.bin
+
+# Environment variables
+.env
