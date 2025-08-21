@@ -2,6 +2,12 @@
 
 基于OpenAI Whisper Large V3的高性能音频转录服务，支持SRT字幕生成和长音频处理。
 
+## 开源说明
+
+本项目已开源，遵循MIT许可证。欢迎贡献代码、报告问题或提出改进建议。
+
+GitHub仓库: https://github.com/youyouhe/youtube-slicer-whisper
+
 ## 功能特性
 
 - **高精度转录**：支持99种语言的音频转录
